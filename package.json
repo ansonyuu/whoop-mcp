@@ -2,7 +2,7 @@
   "name": "whoop-mcp",
   "version": "1.0.0",
   "description": "Model Context Protocol (MCP) server for Whoop API integration",
-  "author": "Jed Patterson",
+  "author": "Anson Yu",
   "license": "MIT",
   "module": "index.ts",
   "type": "module",

@@ -26,6 +26,7 @@ cd whoop-mcp
 ```bash
 echo "WHOOP_EMAIL=your-email@example.com" > .env
 echo "WHOOP_PASSWORD=your-password" >> .env
+echo "WHOOP_CLIENT_ID=your-whoop-client-id" >> .env
 echo "PORT=3000" >> .env
 ```
 
@@ -127,10 +128,11 @@ The server supports two methods for providing credentials:
 
 | Variable         | Required | Default | Description                                    |
 | ---------------- | -------- | ------- | ---------------------------------------------- |
-| `WHOOP_EMAIL`    | Yes      | -       | Your Whoop account email                       |
-| `WHOOP_PASSWORD` | Yes      | -       | Your Whoop account password                    |
-| `MCP_AUTH_TOKEN` | No       | -       | Optional authentication token for MCP requests |
-| `PORT`           | No       | 3000    | Server port                                    |
+| `WHOOP_EMAIL`     | Yes      | -       | Your Whoop account email                       |
+| `WHOOP_PASSWORD`  | Yes      | -       | Your Whoop account password                    |
+| `WHOOP_CLIENT_ID` | Yes      | -       | Your Whoop API client ID                       |
+| `MCP_AUTH_TOKEN`  | No       | -       | Optional authentication token for MCP requests |
+| `PORT`            | No       | 3000    | Server port                                    |
 
 The server will check query parameters first, then fall back to environment variables if not provided.
 

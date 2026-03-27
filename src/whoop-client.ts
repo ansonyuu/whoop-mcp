@@ -10,7 +10,7 @@ export class WhoopClient {
   private config: WhoopConfig;
   private baseUrl: string;
   private tokenData: TokenData | null = null;
-  private readonly CLIENT_ID = "";
+  private readonly CLIENT_ID = process.env.WHOOP_CLIENT_ID || "";
 
   constructor(config: WhoopConfig) {
     this.config = config;
